@@ -385,7 +385,6 @@ export default function App() {
           </div>
 
           <div className="note">
-            PDFs are read in RAM only. Closing the tab clears everything.
           </div>
         </section>
 
@@ -502,8 +501,6 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        Ready for production static hosting. No backend, no uploads, no
-        database.
       </footer>
     </div>
   );
